@@ -1,0 +1,22 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyComponent TDD demo matches snapshot 1`] = `
+<DocumentFragment>
+  <div>
+    <h2>
+      Register Form
+    </h2>
+    <input
+      aria-label="register-input"
+      type="text"
+      value=""
+    />
+    <button>
+      Submit
+    </button>
+    <p
+      aria-label="input-value"
+    />
+  </div>
+</DocumentFragment>
+`;
